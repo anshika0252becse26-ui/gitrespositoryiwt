@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Design with Media Queries</title>
+  <style>
+    html { font-size: 16px; }
+    .banner-heading { font-size: clamp(1.2rem, 2.5vw, 1.75rem); color: #1e3a8a; }
+    .split-layout { display: flex; gap: 1rem; }
+    .panel { width: 50%; padding: 1em; background: #eff6ff; border: 1px solid #93c5fd; }
+    @media (max-width: 640px) {
+      .split-layout { flex-direction: column; }
+      .panel { width: 100%; background: #fef3c7; border-color: #f59e0b; }
+    }
+  </style>
+</head>
+<body>
+  <h1 class="banner-heading">Fluid Typography &amp; Responsive Breakpoints</h1>
+  <div class="split-layout">
+    <div class="panel"><strong>Panel 1:</strong> Occupies 50% width on desktop, 100% on mobile.</div>
+    <div class="panel"><strong>Panel 2:</strong> Automatically stacks below 640px viewport width.</div>
+  </div>
+</body>
+</html>

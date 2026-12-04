@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DOM Manipulation — Interactive To-Do List</title>
+  <style>
+    .completed { text-decoration: line-through; color: #64748b; }
+    li { margin: 6px 0; }
+  </style>
+</head>
+<body>
+  <h2>Lab Practical Task Manager</h2>
+  <input type="text" id="taskInput" placeholder="Enter new practical task...">
+  <button id="addBtn">Add Task</button>
+  <ul id="taskList"></ul>
+
+  <script>
+    const taskInput = document.getElementById("taskInput");
+    const taskList = document.getElementById("taskList");
+
+    document.getElementById("addBtn").addEventListener("click", () => {
+      const text = taskInput.value.trim();
+      if (!text) return;
+
+      const li = document.createElement("li");
+      const span = document.createElement("span");
+      span.textContent = text + " ";
+
+      const doneBtn = document.createElement("button");
+      doneBtn.textContent = "Done";
+      doneBtn.onclick = () => span.classList.toggle("completed");
+
+      const delBtn = document.createElement("button");
+      delBtn.textContent = "Remove";
+      delBtn.onclick = () => li.remove();
+
+      li.append(span, doneBtn, " ", delBtn);
+      taskList.appendChild(li);
+      taskInput.value = "";
+    });
+  </script>
+</body>
+</html>

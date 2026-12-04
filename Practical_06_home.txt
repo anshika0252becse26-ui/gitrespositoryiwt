@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSE Department — Home</title>
+</head>
+<body>
+  <a href="#main-content">Skip to Main Content</a>
+  <header>
+    <nav aria-label="Primary Navigation">
+      <ul style="list-style:none; display:flex; gap:18px; padding:0;">
+        <li><a href="Practical_06_home.html" aria-current="page">Home</a></li>
+        <li><a href="Practical_06_courses.html">Courses</a></li>
+        <li><a href="Practical_06_courses.html#lab-schedule">Lab Schedule</a></li>
+        <li><a href="Practical_06_contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <h1>Department of Computer Science &amp; Engineering</h1>
+    <p>View our <a href="Practical_06_courses.html#core-subjects">First-Year Core Curriculum</a> or jump to <a href="#announcements">Latest Announcements</a>.</p>
+    <section id="announcements">
+      <h2>Latest Announcements</h2>
+      <p>Practical file evaluation for 26CSE0106 will be conducted in Lab-4.</p>
+    </section>
+  </main>
+</body>
+</html>

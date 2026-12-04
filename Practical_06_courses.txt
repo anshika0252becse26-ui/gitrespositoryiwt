@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSE Department — Courses</title>
+</head>
+<body>
+  <a href="#main-content">Skip to Main Content</a>
+  <header>
+    <nav aria-label="Primary Navigation">
+      <ul style="list-style:none; display:flex; gap:18px; padding:0;">
+        <li><a href="Practical_06_home.html">Home</a></li>
+        <li><a href="Practical_06_courses.html" aria-current="page">Courses</a></li>
+        <li><a href="Practical_06_courses.html#lab-schedule">Lab Schedule</a></li>
+        <li><a href="Practical_06_contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="core-subjects">
+      <h1>First-Year B.E. CSE Courses</h1>
+      <ul>
+        <li>26CSE0106 — Introduction to Web Technologies (4 Credits)</li>
+        <li>26MAT0102 — Engineering Mathematics-I (4 Credits)</li>
+      </ul>
+    </section>
+
+    <section id="lab-schedule">
+      <h2>Lab Schedule</h2>
+      <p>Group G4 Practical Lab — Every Monday from 01:00 PM to 03:00 PM in Lab-4.</p>
+    </section>
+  </main>
+</body>
+</html>

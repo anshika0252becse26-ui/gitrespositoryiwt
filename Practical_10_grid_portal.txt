@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Grid Portal Layout</title>
+  <style>
+    .portal-grid {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      grid-template-rows: auto 1fr auto;
+      grid-template-areas:
+        "header header"
+        "sidebar main"
+        "footer footer";
+      gap: 10px;
+    }
+    .p-header { grid-area: header; background: #1e3a8a; color: #fff; padding: 12px; }
+    .p-sidebar { grid-area: sidebar; background: #e2e8f0; padding: 12px; }
+    .p-main { grid-area: main; background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px; }
+    .p-footer { grid-area: footer; background: #334155; color: #fff; padding: 8px 12px; }
+  </style>
+</head>
+<body>
+  <div class="portal-grid">
+    <header class="p-header"><strong>Chitkara University — Student Academic Portal</strong></header>
+    <aside class="p-sidebar">
+      <strong>Quick Links</strong>
+      <ul>
+        <li>Attendance (92%)</li>
+        <li>Exam Datesheet</li>
+        <li>Fee Receipt</li>
+      </ul>
+    </aside>
+    <main class="p-main">
+      <h3>Semester 1 Academic Summary</h3>
+      <p>All practical experiments for 26CSE0106 are up to date. Two-dimensional track alignment is governed by CSS Grid.</p>
+    </main>
+    <footer class="p-footer">&copy; 2026 Department of Computer Science &amp; Engineering</footer>
+  </div>
+</body>
+</html>

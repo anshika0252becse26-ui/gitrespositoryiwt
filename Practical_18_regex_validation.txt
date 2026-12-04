@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript RegExp Form Validation</title>
+</head>
+<body>
+  <h2>Account Security Registration</h2>
+  <form id="signupForm" novalidate>
+    Email: <input type="text" id="email"> <span id="emailErr" style="color:#dc2626;"></span><br><br>
+    Mobile: <input type="text" id="mobile"> <span id="mobileErr" style="color:#dc2626;"></span><br><br>
+    Password: <input type="password" id="pwd"> <span id="pwdErr" style="color:#dc2626;"></span><br><br>
+    <button type="submit">Create Account</button>
+  </form>
+
+  <script>
+    document.getElementById("signupForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const emailRegex = /^[\w.-]+@[\w.-]+\.[a-zA-Z]{2,}$/;
+      const mobileRegex = /^[6-9]\d{9}$/;
+      const pwdRegex = /^(?=.*[A-Z])(?=.*\d).{8,}$/;
+
+      emailErr.textContent = emailRegex.test(email.value.trim()) ? "" : "Enter a valid email address.";
+      mobileErr.textContent = mobileRegex.test(mobile.value.trim()) ? "" : "Must be 10 digits starting with 6–9.";
+      pwdErr.textContent = pwdRegex.test(pwd.value) ? "" : "Min 8 chars, 1 uppercase & 1 digit.";
+    });
+  </script>
+</body>
+</html>

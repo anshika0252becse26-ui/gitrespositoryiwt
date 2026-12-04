@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Flexbox Navigation & Gallery</title>
+  <style>
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #1e293b;
+      color: #ffffff;
+      padding: 12px 18px;
+    }
+    .nav-menu { display: flex; gap: 18px; list-style: none; margin: 0; padding: 0; }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 16px;
+    }
+    .card {
+      flex: 1 1 160px;
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      padding: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div><strong>CSE Coding Society</strong></div>
+    <ul class="nav-menu">
+      <li>Home</li>
+      <li>Workshops</li>
+      <li>Hackathons</li>
+      <li>Join</li>
+    </ul>
+  </header>
+
+  <section class="gallery">
+    <article class="card">
+      <h3>HTML5 Lab</h3>
+      <p>Semantic web architecture &amp; forms.</p>
+    </article>
+    <article class="card">
+      <h3>CSS3 Sprint</h3>
+      <p>Flexbox, Grid &amp; fluid design.</p>
+    </article>
+    <article class="card">
+      <h3>JS DOM Clinic</h3>
+      <p>Interactive events &amp; async APIs.</p>
+    </article>
+  </section>
+</body>
+</html>

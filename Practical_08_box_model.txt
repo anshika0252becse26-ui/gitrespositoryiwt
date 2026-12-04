@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Box Model Comparison</title>
+  <style>
+    .showcase { display: flex; gap: 20px; background: #f1f5f9; padding: 16px; }
+    .card {
+      width: 240px;
+      padding: 16px;
+      border: 4px solid #1e3a8a;
+      margin: 10px;
+      background: #ffffff;
+    }
+    .default-box { box-sizing: content-box; border-color: #0f766e; }
+    .modern-box { box-sizing: border-box; border-color: #1e3a8a; }
+  </style>
+</head>
+<body>
+  <div class="showcase">
+    <div class="card default-box">
+      <h3>Ergonomic Mouse</h3>
+      <p><strong>box-sizing: content-box</strong></p>
+      <p>Declared Width: 240px<br>Rendered Outer Width: 280px (240 + 32 + 8)</p>
+    </div>
+    <div class="card modern-box">
+      <h3>Mechanical Keyboard</h3>
+      <p><strong>box-sizing: border-box</strong></p>
+      <p>Declared Width: 240px<br>Rendered Outer Width: 240px (Exact)</p>
+    </div>
+  </div>
+</body>
+</html>

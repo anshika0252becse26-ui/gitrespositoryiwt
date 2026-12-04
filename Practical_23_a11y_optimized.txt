@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WCAG 2.1 AA compliant academic portal page">
+  <title>Accessible Academic Portal</title>
+  <style>
+    body { color: #0f172a; background: #ffffff; }
+    a:focus-visible, button:focus-visible, input:focus-visible {
+      outline: 3px solid #1d4ed8;
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Department Resource Center</h1>
+    <img src="server-rack.png" alt="University cloud computing laboratory server rack">
+    <form role="search">
+      <label for="q">Search Syllabus:</label>
+      <input id="q" type="search">
+      <button type="submit" aria-label="Submit syllabus search">Search</button>
+    </form>
+  </main>
+</body>
+</html>

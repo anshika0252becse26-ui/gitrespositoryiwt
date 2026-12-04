@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Web Storage API — LocalStorage & SessionStorage</title>
+</head>
+<body>
+  <h2>Student Workspace Preferences</h2>
+  <input type="text" id="prefLang" placeholder="Favorite Language (e.g., JavaScript)">
+  <button onclick="saveData()">Save Preferences</button>
+  <button onclick="loadData()">Load Preferences</button>
+  <button onclick="clearData()">Clear Storage</button>
+  <p id="outputMsg"></p>
+
+  <script>
+    function saveData() {
+      const profileObj = { language: prefLang.value, group: "CSE-G4", updated: "2026-11-22" };
+      localStorage.setItem("studentPrefs", JSON.stringify(profileObj));
+      sessionStorage.setItem("labSessionId", "LAB-26CSE0106-99");
+      outputMsg.textContent = "Saved JSON to LocalStorage and Session ID to SessionStorage.";
+    }
+
+    function loadData() {
+      const raw = localStorage.getItem("studentPrefs");
+      if (!raw) {
+        outputMsg.textContent = "No stored data found.";
+        return;
+      }
+      const parsed = JSON.parse(raw);
+      const sid = sessionStorage.getItem("labSessionId") || "Expired (New Tab)";
+      outputMsg.textContent = `Restored -> Language: ${parsed.language}, Group: ${parsed.group}, Session: ${sid}`;
+    }
+
+    function clearData() {
+      localStorage.removeItem("studentPrefs");
+      sessionStorage.clear();
+      outputMsg.textContent = "Storage cleared.";
+    }
+  </script>
+</body>
+</html>

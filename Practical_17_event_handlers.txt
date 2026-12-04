@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Event Handling — Character Counter & Theme Toggle</title>
+  <style>
+    .card-box { padding: 16px; border: 1px solid #94a3b8; background: #ffffff; color: #0f172a; }
+    .dark-theme { background: #1e293b; color: #f8fafc; border-color: #475569; }
+    .warn { color: #dc2626; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="card-box" id="workspace">
+    <button id="toggleTheme">Switch Theme (Alt+T)</button><br><br>
+    <label for="bioInput">Student Bio (Max 150 chars):</label><br>
+    <textarea id="bioInput" rows="3" cols="46" maxlength="150"></textarea>
+    <p>Remaining Characters: <span id="remCount">150</span> / 150</p>
+  </div>
+
+  <script>
+    const workspace = document.getElementById("workspace");
+    const bioInput = document.getElementById("bioInput");
+    const remCount = document.getElementById("remCount");
+
+    bioInput.addEventListener("input", () => {
+      const remaining = 150 - bioInput.value.length;
+      remCount.textContent = remaining;
+      remCount.classList.toggle("warn", remaining <= 20);
+    });
+
+    function flipTheme() {
+      workspace.classList.toggle("dark-theme");
+    }
+
+    document.getElementById("toggleTheme").addEventListener("click", flipTheme);
+    document.addEventListener("keydown", (e) => {
+      if (e.altKey && e.key.toLowerCase() === "t") flipTheme();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Cascade & Specificity Demo</title>
+  <style>
+    p { color: #334155; font-size: 16px; }
+    .alert-text { color: #15803d; font-weight: bold; }
+    .alert-text { color: #d97706; }
+    #special-alert { color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <p>1. Element Selector (p): Styled dark slate.</p>
+  <p class="alert-text">2. Class Selector (.alert-text): Later amber rule overrides earlier green.</p>
+  <p class="alert-text" id="special-alert">3. ID Selector (#special-alert): Blue overrides class selector.</p>
+  <p class="alert-text" id="special-alert" style="color: #dc2626;">4. Inline Style: Crimson overrides ID, class, and element rules.</p>
+</body>
+</html>

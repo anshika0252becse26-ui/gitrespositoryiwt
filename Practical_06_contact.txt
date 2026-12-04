@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSE Department — Contact</title>
+</head>
+<body>
+  <a href="#main-content">Skip to Main Content</a>
+  <header>
+    <nav aria-label="Primary Navigation">
+      <ul style="list-style:none; display:flex; gap:18px; padding:0;">
+        <li><a href="Practical_06_home.html">Home</a></li>
+        <li><a href="Practical_06_courses.html">Courses</a></li>
+        <li><a href="Practical_06_courses.html#lab-schedule">Lab Schedule</a></li>
+        <li><a href="Practical_06_contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <h1>Contact Department of CSE</h1>
+    <p>Turing Block, Chitkara University, Punjab — 140401</p>
+  </main>
+</body>
+</html>

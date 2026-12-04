@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 1 - Live Server & DevTools</title>
+  <style>
+    body { font-family: Georgia, serif; background-color: #f8fafc; padding: 24px; }
+    .status-card { width: 360px; padding: 18px; border: 2px solid #1e3a8a; background-color: #eff6ff; color: #0f172a; }
+  </style>
+</head>
+<body>
+  <div class="status-card" id="status-card">
+    <h2>Local Development Environment Active</h2>
+    <p>This document is served over HTTP via VS Code Live Server on port 5500.</p>
+  </div>
+  <script>
+    console.info("Live Server connected successfully at:", new Date().toLocaleTimeString());
+    console.log("Card Width (offsetWidth):", document.getElementById("status-card").offsetWidth + "px");
+  </script>
+</body>
+</html>

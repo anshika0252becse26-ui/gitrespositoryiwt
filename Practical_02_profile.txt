@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Raghav Verma — Semantic HTML5 Profile</title>
+</head>
+<body>
+  <header>
+    <h1>Raghav Verma</h1>
+    <p>B.E. Computer Science &amp; Engineering | Roll No: 2610990412</p>
+    <nav aria-label="Profile Sections">
+      <a href="#about">About Me</a> |
+      <a href="#projects">Projects</a> |
+      <a href="#skills">Technical Skills</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>First-year Computer Science undergraduate specializing in accessible frontend engineering, semantic web standards, and responsive user interfaces.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Academic Projects</h2>
+      <article>
+        <h3>1. University Symposium Portal</h3>
+        <p>Developed an accessible event schedule and registration portal using pure semantic HTML5 landmarks.</p>
+      </article>
+      <article>
+        <h3>2. Department Digital Notice Board</h3>
+        <p>Structured weekly academic circulars using chronological article feeds and keyboard-friendly navigation.</p>
+      </article>
+    </section>
+
+    <aside id="skills">
+      <h3>Core Competencies</h3>
+      <ul>
+        <li>Semantic HTML5 &amp; ARIA Accessibility</li>
+        <li>CSS3 Flexbox, Grid &amp; Media Queries</li>
+        <li>JavaScript ES6+ &amp; DOM Scripting</li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Raghav Verma | Email: raghav.verma@chitkara.edu.in</p>
+  </footer>
+</body>
+</html>

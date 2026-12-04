@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Campus Multimedia Showcase</title>
+</head>
+<body>
+  <h1>Chitkara University Digital Media Gallery</h1>
+
+  <figure>
+    <picture>
+      <source media="(min-width: 768px)" srcset="campus-panorama.jpg">
+      <img src="campus-compact.jpg" alt="Turing Block Engineering Campus" style="max-width:100%; height:auto;">
+    </picture>
+    <figcaption>Figure 1: Art-directed responsive campus image using HTML5 &lt;picture&gt;.</figcaption>
+  </figure>
+
+  <section>
+    <h2>1. University Convocation Theme (HTML5 Audio)</h2>
+    <audio controls preload="metadata">
+      <source src="convocation-theme.mp3" type="audio/mpeg">
+      <source src="convocation-theme.ogg" type="audio/ogg">
+      Your browser does not support native HTML5 audio playback.
+    </audio>
+  </section>
+
+  <section>
+    <h2>2. Web Technologies Lab Orientation (HTML5 Video)</h2>
+    <video width="480" controls poster="lab-thumbnail.jpg">
+      <source src="lab-orientation.mp4" type="video/mp4">
+      <source src="lab-orientation.webm" type="video/webm">
+      <track src="subtitles-en.vtt" kind="captions" srclang="en" label="English" default>
+      HTML5 video is unsupported. <a href="lab-orientation.mp4">Download MP4 Video</a>.
+    </video>
+  </section>
+</body>
+</html>
