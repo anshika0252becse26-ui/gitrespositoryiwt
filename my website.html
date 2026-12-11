@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Notes — Blog</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#" class="logo">Daily Notes</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#featured">Featured</a>
+        <a href="#posts">Articles</a>
+        <a href="#about">About</a>
+        <a href="#newsletter" class="btn-nav">Subscribe</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-layout">
+    <div class="content-column">
+      <!-- Featured Post -->
+      <section id="featured" class="featured-card">
+        <span class="badge">Featured</span>
+        <h1>Building Calm, Fast Websites Without Bloat</h1>
+        <p class="meta">By Alex Rivera · Dec 11, 2026 · 5 min read</p>
+        <p class="excerpt">
+          Modern web pages often ship megabytes of scripts for simple layouts. Here is how
+          semantic HTML and modern CSS keep pages fast, accessible, and easy to maintain.
+        </p>
+        <a href="#posts" class="read-more">Read article →</a>
+      </section>
+
+      <!-- Recent Posts Grid -->
+      <section id="posts" class="posts-section">
+        <h2>Latest Articles</h2>
+        <div class="posts-grid">
+          <article class="post-card">
+            <span class="category">CSS</span>
+            <h3><a href="#">CSS Grid vs. Flexbox: When to Use Which</a></h3>
+            <p class="meta">Dec 5, 2026 · 4 min read</p>
+            <p>Use Grid for two-dimensional page layouts and Flexbox for aligning items in a single row or column.</p>
+          </article>
+
+          <article class="post-card">
+            <span class="category">Typography</span>
+            <h3><a href="#">Readable Line Lengths and Fluid Type</a></h3>
+            <p class="meta">Nov 28, 2026 · 6 min read</p>
+            <p>Aim for 55–75 characters per line and comfortable line height so long-form posts stay effortless to read.</p>
+          </article>
+
+          <article class="post-card">
+            <span class="category">Workflow</span>
+            <h3><a href="#">A Simple Markdown-to-HTML Writing Habit</a></h3>
+            <p class="meta">Nov 19, 2026 · 3 min read</p>
+            <p>Drafting in plain text removes formatting friction and lets you focus on structure and clarity first.</p>
+          </article>
+
+          <article class="post-card">
+            <span class="category">Accessibility</span>
+            <h3><a href="#">Color Contrast and Keyboard Focus Basics</a></h3>
+            <p class="meta">Nov 10, 2026 · 5 min read</p>
+            <p>Clear focus outlines and strong text-to-background contrast make every visitor's experience smoother.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div id="about" class="widget">
+        <h3>About This Blog</h3>
+        <p>Short essays and practical notes on front-end craft, design systems, and everyday tools.</p>
+      </div>
+
+      <div class="widget">
+        <h3>Categories</h3>
+        <ul class="category-list">
+          <li><a href="#">CSS <span>8</span></a></li>
+          <li><a href="#">Typography <span>5</span></a></li>
+          <li><a href="#">Workflow <span>6</span></a></li>
+          <li><a href="#">Accessibility <span>4</span></a></li>
+        </ul>
+      </div>
+
+      <div id="newsletter" class="widget">
+        <h3>Newsletter</h3>
+        <p>Get new posts once a week. No spam.</p>
+        <form class="newsletter-form" action="#" method="post">
+          <label for="email" class="sr-only">Email address</label>
+          <input id="email" type="email" placeholder="you@example.com" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© 2026 Daily Notes. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">RSS</a>
+        <a href="#">Archive</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
